@@ -1,53 +1,53 @@
-# Build results
-bin/
-obj/
+# # Build results
+# bin/
+# obj/
  
-# Rider / VS Code project settings
-.idea/
-.vscode/
+# # Rider / VS Code project settings
+# .idea/
+# .vscode/
  
-# User-specific files
-*.user
-*.userosscache
+# # User-specific files
+# *.user
+# *.userosscache
  
-# Logs
-*.log
+# # Logs
+# *.log
  
-# Test results
-TestResults/
-*.coverage
-*.coveragexml
+# # Test results
+# TestResults/
+# *.coverage
+# *.coveragexml
  
-# NuGet
-*.nupkg
-*.snupkg
-packages/
-*.nuget.props
-*.nuget.targets
+# # NuGet
+# *.nupkg
+# *.snupkg
+# packages/
+# *.nuget.props
+# *.nuget.targets
  
-# ASP.NET temporary files
-project.lock.json
-artifacts/
+# # ASP.NET temporary files
+# project.lock.json
+# artifacts/
  
-# Cache
-*.dbmdl
-*.bak
-*.cache
-*.swp
+# # Cache
+# *.dbmdl
+# *.bak
+# *.cache
+# *.swp
 
-# Ignore database/cache/temp files
-*.db
-*.db-shm
-*.db-wal
-*.log
-*.pma
-*.journal
-*.lockfile
+# # Ignore database/cache/temp files
+# *.db
+# *.db-shm
+# *.db-wal
+# *.log
+# *.pma
+# *.journal
+# *.lockfile
  
-# Ignore system-specific files
-.DS_Store
-Thumbs.db
+# # Ignore system-specific files
+# .DS_Store
+# Thumbs.db
  
-# Ignore VSCode settings if not needed
-.vscode/
+# # Ignore VSCode settings if not needed
+# .vscode/
  
