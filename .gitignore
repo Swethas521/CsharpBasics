@@ -34,3 +34,20 @@ artifacts/
 *.bak
 *.cache
 *.swp
+
+# Ignore database/cache/temp files
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.pma
+*.journal
+*.lockfile
+ 
+# Ignore system-specific files
+.DS_Store
+Thumbs.db
+ 
+# Ignore VSCode settings if not needed
+.vscode/
+ 
